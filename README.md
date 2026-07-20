@@ -1,4 +1,4 @@
-<h1 align="center">Wazzup, I’m Janvsec 🔥</h1>
+<h1 align="center">Wazzup🔥</h1>
 
 
 I’m a student from Slovakia with a passion for cybersecurity. I love figuring out how things work and how they can be secured or exploited.
