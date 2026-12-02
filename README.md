@@ -1,12 +1,22 @@
-<h1 align="center">Wazzup🔥</h1>
-
-
-I’m a student from Slovakia with a passion for cybersecurity. I love figuring out how things work and how they can be secured or exploited.
-
-I’m currently working toward the TryHackMe Cyber Security 101 (SEC1) certification because I genuinely enjoy this and want to do it professionally.
-
----
-
-<p align="center">
-  ⚡ Identify • Protect • Detect • Respond • Recover • Repeat 🔁
-</p>
+```
+janvsec@github:~$ fastfetch
+                     
+                 -%@@@@@@@=.                       janvsec@slovakia
+       $@@@@@@@@@@*:.  .:=@@@@@@@@@@@:             ----------------
+      =@@@@*-.                 :*%@@@%             Name: Ján-Vojvoda
+      +@@@-  .@@@@@@@@@@@@@@@@@*  @@@@             Location: Slovakia
+      +@@@-    :@@@@@@@@@@@@@@@   @@@@             Role: Student
+      +@@@-              *@@@@.   @@@@             Uptime: 18 years
+      =@@@-             -@@@@:    @@@%             Interest: Cybersecurity / IT
+      .@@@+     .-.    :@@@@+    :@@@*             OS: Debian GNU/Linux 13
+       @@@%     #@@:   *@@@@.    +@@@:             Host: Windows 11 / WSL2   
+       @@@@:   -@@@@- :@@@@-    .@@@@              Shell: bash            
+       :@@@%.   *@@@@-@@@@+     +@@@%                        
+        @@@@+    *@@@@@@@%     -@@@@:              contact_me             
+        :@@@@=    +@@@@@@.    :@@@@=               ----------            
+         :@@@@*    -@@@@:    :@@@@-                Email: info@janvojvoda.tech
+           -@@@@:   :@@+    @@@@+                  Website: janvojvoda.tech
+             .@@@@:   =  :#@@@:                    LinkedIn: linkedin.com/in/janvojvoda/
+                =@@@=..-@@@#.
+                  .*@@@@%:
+```
